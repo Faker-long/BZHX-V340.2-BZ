@@ -1,0 +1,656 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6F68BC3F-E8FF-454C-A5D2-0EEADD30FB2C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>flw</RootNamespace>
+    <AssemblyName>Solder</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>LogoIcon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AdtMove, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\AdtMove.dll</HintPath>
+    </Reference>
+    <Reference Include="BgCard, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\BgCard.dll</HintPath>
+    </Reference>
+    <Reference Include="controldll, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\controldll.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2, Version=9.0.0.0, Culture=neutral, PublicKeyToken=e116d99a00eca71b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="dog_net_windows, Version=1.0.1.28668, Culture=neutral, PublicKeyToken=56120be447701319, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\dog_net_windows.dll</HintPath>
+    </Reference>
+    <Reference Include="EthernetFunc, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\EthernetFunc.dll</HintPath>
+    </Reference>
+    <Reference Include="FLWDLL, Version=0.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\FLWDLL.dll</HintPath>
+    </Reference>
+    <Reference Include="GV2DCoreLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\GV2DCoreLib.dll</HintPath>
+    </Reference>
+    <Reference Include="halcondotnet, Version=20.11.0.0, Culture=neutral, PublicKeyToken=4973bed59ddbf2b8, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\halcondotnet.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="HslCommunication, Version=11.5.3.0, Culture=neutral, PublicKeyToken=3d72ad3b6b5ec0e3, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\HslCommunication.dll</HintPath>
+    </Reference>
+    <Reference Include="HtmlAgilityPack, Version=1.11.57.0, Culture=neutral, PublicKeyToken=bd319b19eaf3b43a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\格润焊锡\惠州-标准焊锡+mes\标准焊锡 V306.14.8\bin\Debug\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="INIFileParser, Version=2.5.2.0, Culture=neutral, PublicKeyToken=79af7b307b65cf3c, processorArchitecture=MSIL">
+      <HintPath>..\packages\ini-parser.2.5.2\lib\net20\INIFileParser.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.CadSDIWndLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>bin\Release\Interop.CadSDIWndLib.dll</HintPath>
+    </Reference>
+    <Reference Include="MesSharp, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\MesSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="MesSharp.Core, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\MesSharp.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="MesVariables, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\MesVariables.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="SimpleGlueVision, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\SimpleGlueVision.dll</HintPath>
+    </Reference>
+    <Reference Include="SocketLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Debug\SocketLib.dll</HintPath>
+    </Reference>
+    <Reference Include="SunnyUI">
+      <HintPath>bin\Release\GV\SunnyUI.dll</HintPath>
+    </Reference>
+    <Reference Include="SunnyUI.Common">
+      <HintPath>bin\Release\Plugins\SunnyUI.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="UsbDog, Version=0.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\UsbDog.dll</HintPath>
+    </Reference>
+    <Reference Include="usedog, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\usedog.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Cord 运动\ItNode 指令实现\2D视觉\ItCheckFly 飞拍检测.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\2D视觉\ItMarkOk 指令检测.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\MES\MesCheckIn.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\MES\MesCheckOut.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItPointRun 单点指令.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderArc3 拖焊圆弧.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderCircle 拖焊整圆.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderClean 指令清洗.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderEnd 拖焊终点.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderLine 拖焊直线.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderPoint 点焊.cs" />
+    <Compile Include="Cord 运动\ItNode 指令实现\焊锡指令\ItSolderStart 拖焊起点.cs" />
+    <Compile Include="Cord 运动\圆弧阵列\CircleArray 圆弧阵列.cs" />
+    <Compile Include="Cord 运动\外部通讯\TCP通讯\PLCMethod.cs" />
+    <Compile Include="Cord 运动\外部通讯\TCP通讯\TCPClient.cs" />
+    <Compile Include="Cord 运动\外部通讯\TCP通讯\TCPServer.cs" />
+    <Compile Include="Cord 运动\外部通讯\TCP通讯\TCPServer一问一答.cs" />
+    <Compile Include="Cord 运动\焊锡相关流程\SolderAutoClean 自动清洗.cs" />
+    <Compile Include="Cord 运动\外部通讯\DataBase 数据库\SqlServerHelper.cs" />
+    <Compile Include="Cord 运动\焊锡相关流程\SolderFunc.cs" />
+    <Compile Include="FrmApolo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmApolo.Designer.cs">
+      <DependentUpon>FrmApolo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOpenFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOpenFile.designer.cs">
+      <DependentUpon>FrmOpenFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cord 运动\外部通讯\Ftp 文件传输\FtpHelper.cs" />
+    <Compile Include="LightE API\LEApp.cs" />
+    <Compile Include="LightE API\LEConfocalDLL.cs" />
+    <Compile Include="LightE API\LEMotionCard.cs" />
+    <Compile Include="LightE API\LEOldFuncation.cs" />
+    <Compile Include="LightE API\LEParamDefine.cs" />
+    <Compile Include="LightE API\LEReturnValue.cs" />
+    <Compile Include="MesIntegration\Helpers\ConfigHelper.cs" />
+    <Compile Include="MesIntegration\Helpers\HttpHelper.cs" />
+    <Compile Include="MesIntegration\Models\MesConfig.cs" />
+    <Compile Include="Mes\FrmMes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mes\FrmMes.designer.cs">
+      <DependentUpon>FrmMes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cord 运动\外部通讯\Modbus 串口\BgModbus.cs" />
+    <Compile Include="Cord 运动\外部通讯\Modbus 串口\Temperature.cs" />
+    <Compile Include="Other\CheckConcise.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Other\CheckConcise.designer.cs">
+      <DependentUpon>CheckConcise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other\CheckDetailInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Other\CheckDetailInfo.designer.cs">
+      <DependentUpon>CheckDetailInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other\CheckView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Other\CheckView.designer.cs">
+      <DependentUpon>CheckView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PictureShow\FrmShowPicture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PictureShow\FrmShowPicture.designer.cs">
+      <DependentUpon>FrmShowPicture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Solder\Solder.cs" />
+    <Compile Include="Cord 运动\外部通讯\USB\ScanerHook.cs" />
+    <Compile Include="TxtString.cs" />
+    <Compile Include="Asix.cs" />
+    <Compile Include="Bgmove.cs" />
+    <Compile Include="Enum.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAlmMsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAlmMsg.Designer.cs">
+      <DependentUpon>FrmAlmMsg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAllMove.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAllMove.designer.cs">
+      <DependentUpon>FrmAllMove.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCode.designer.cs">
+      <DependentUpon>FrmCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGlueLasi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGlueLasi.Designer.cs">
+      <DependentUpon>FrmGlueLasi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmKeyHot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmKeyHot.Designer.cs">
+      <DependentUpon>FrmKeyHot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOther.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOther.Designer.cs">
+      <DependentUpon>FrmOther.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPositionHelper.cs" />
+    <Compile Include="FrmCardIO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCardIO.designer.cs">
+      <DependentUpon>FrmCardIO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTip.Designer.cs">
+      <DependentUpon>FrmTip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSetColor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSetColor.designer.cs">
+      <DependentUpon>FrmSetColor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTestDev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTestDev.Designer.cs">
+      <DependentUpon>FrmTestDev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmEdit.Designer.cs">
+      <DependentUpon>FrmEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUpdate.Designer.cs">
+      <DependentUpon>FrmUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMulSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMulSet.Designer.cs">
+      <DependentUpon>FrmMulSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOutput.Designer.cs">
+      <DependentUpon>FrmOutput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChoiceItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChoiceItem.Designer.cs">
+      <DependentUpon>FrmChoiceItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmZLaserGunHigh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmZLaserGunHigh.Designer.cs">
+      <DependentUpon>FrmZLaserGunHigh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HandBox.cs" />
+    <Compile Include="FrmHandBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHandBox.designer.cs">
+      <DependentUpon>FrmHandBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmInput.Designer.cs">
+      <DependentUpon>FrmInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLogo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogo.Designer.cs">
+      <DependentUpon>FrmLogo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMonitorCase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMonitorCase.Designer.cs">
+      <DependentUpon>FrmMonitorCase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="FrmSysPara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSysPara.Designer.cs">
+      <DependentUpon>FrmSysPara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmFilePara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFilePara.Designer.cs">
+      <DependentUpon>FrmFilePara.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAlmMsg.resx">
+      <DependentUpon>FrmAlmMsg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAllMove.resx">
+      <DependentUpon>FrmAllMove.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmApolo.resx">
+      <DependentUpon>FrmApolo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCode.resx">
+      <DependentUpon>FrmCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGlueLasi.resx">
+      <DependentUpon>FrmGlueLasi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmKeyHot.resx">
+      <DependentUpon>FrmKeyHot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOpenFile.resx">
+      <DependentUpon>FrmOpenFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOther.resx">
+      <DependentUpon>FrmOther.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCardIO.resx">
+      <DependentUpon>FrmCardIO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTip.resx">
+      <DependentUpon>FrmTip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSetColor.resx">
+      <DependentUpon>FrmSetColor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTestDev.resx">
+      <DependentUpon>FrmTestDev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEdit.resx">
+      <DependentUpon>FrmEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUpdate.resx">
+      <DependentUpon>FrmUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMulSet.resx">
+      <DependentUpon>FrmMulSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOutput.resx">
+      <DependentUpon>FrmOutput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChoiceItem.resx">
+      <DependentUpon>FrmChoiceItem.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHandBox.resx">
+      <DependentUpon>FrmHandBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmInput.resx">
+      <DependentUpon>FrmInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogo.resx">
+      <DependentUpon>FrmLogo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMonitorCase.resx">
+      <DependentUpon>FrmMonitorCase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmZLaserGunHigh.resx">
+      <DependentUpon>FrmZLaserGunHigh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mes\FrmMes.resx">
+      <DependentUpon>FrmMes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other\CheckConcise.resx">
+      <DependentUpon>CheckConcise.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other\CheckDetailInfo.resx">
+      <DependentUpon>CheckDetailInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other\CheckView.resx">
+      <DependentUpon>CheckView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PictureShow\FrmShowPicture.resx">
+      <DependentUpon>FrmShowPicture.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSysPara.resx">
+      <DependentUpon>FrmSysPara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmFilePara.resx">
+      <DependentUpon>FrmFilePara.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ClassDiagram1.cd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ClassDiagram2.cd" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pic\1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pic\58.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pic\3.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pic\59.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_IN1.png" />
+    <None Include="Resources\ic_left_n.png" />
+    <None Include="Resources\ic_paicj1.png" />
+    <None Include="Resources\ic_paicj.png" />
+    <None Include="Resources\LogoImage.jpg" />
+    <None Include="pic\close.bmp" />
+    <None Include="pic\open.bmp" />
+    <None Include="pic\emp.bmp" />
+    <None Include="ICO\duizhen.bmp" />
+    <None Include="ImageUP\ic_ccd_light.png" />
+    <None Include="ImageUP\ic_jianpan.png" />
+    <None Include="pic\44.BMP" />
+    <None Include="pic\45.BMP" />
+    <None Include="pic\46.BMP" />
+    <None Include="pic\47.BMP" />
+    <None Include="pic\48.BMP" />
+    <None Include="pic\49.BMP" />
+    <None Include="pic\50.BMP" />
+    <None Include="pic\51.bmp" />
+    <None Include="ImageUP\ic_moveImg.png" />
+    <None Include="ImageUP\ic_scaleImg.png" />
+    <None Include="ImageUP\ic_startVision.png" />
+    <None Include="ImageUP\ic_stopVision.png" />
+    <None Include="ImageUP\ic_GrabImageUp.png" />
+    <None Include="ImageUP\ic_up_n.png" />
+    <None Include="ImageUP\ic_zT1.png" />
+    <None Include="ImageUP\ic_CenterUp.png" />
+    <None Include="ImageUP\ic_width_add.png" />
+    <None Include="ImageUP\ic_width_dec.png" />
+    <None Include="ImageUP\防固化双击1.png" />
+    <None Include="ImageUP\ic_OUT1.png" />
+    <None Include="ImageUP\ic_press_n.png" />
+    <None Include="ImageDown\ic_press_p.png" />
+    <None Include="ImageUP\sys_start.png" />
+    <None Include="ImageUP\sys_start_p.png" />
+    <None Include="ImageUP\sys_alarm_p.png" />
+    <None Include="ImageUP\sys_pause_p.png" />
+    <None Include="ImageUP\sys_reset_p.png" />
+    <None Include="ImageUP\sys_stop_p.png" />
+    <None Include="ImageDown\sys_alarm_n.png" />
+    <None Include="ImageDown\sys_pause_n.png" />
+    <None Include="ImageDown\sys_reset_n.png" />
+    <None Include="ImageDown\sys_start_n.png" />
+    <None Include="ImageDown\sys_stop_n.png" />
+    <None Include="ImageUP\ic_IN1.png" />
+    <Content Include="favicon.ico" />
+    <Content Include="LogoIcon.ico" />
+    <None Include="pic\Array0.png" />
+    <None Include="pic\Array1.png" />
+    <None Include="pic\Array2.png" />
+    <Content Include="pic\baigu.ico" />
+    <None Include="ICO\eraser.png" />
+    <None Include="ICO\左右.PNG" />
+    <None Include="ICO\上下.PNG" />
+    <None Include="ICO\ic_zoom_reset.png" />
+    <None Include="ICO\ic_zoom_in.png" />
+    <None Include="ICO\ic_save.png" />
+    <None Include="ICO\ic_read_image.png" />
+    <None Include="ICO\ic_gen_circle.png" />
+    <None Include="pic\60.BMP" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BgCarry\BgCarry.csproj">
+      <Project>{660df657-e754-4417-b4cb-10e035d6dbb8}</Project>
+      <Name>BgCarry</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BgClass\BgClass.csproj">
+      <Project>{e5060aff-2c0e-44c1-b7ab-e202d91775b3}</Project>
+      <Name>BgClass</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BgMath\BgMath.csproj">
+      <Project>{62a0b466-e2dd-4a4c-bd1f-6e1e0070cdfd}</Project>
+      <Name>BgMath</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BgPbFn\BgPbFn.csproj">
+      <Project>{600688bb-0134-47bf-b65e-533caf3acf5d}</Project>
+      <Name>BgPbFn</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="MesIntegration\Business\" />
+    <Folder Include="MesIntegration\Common\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
